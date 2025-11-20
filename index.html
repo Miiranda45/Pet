@@ -1,0 +1,59 @@
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Bem-estar em 4 Patas</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1><i class="fa-solid fa-cat"></i> Bem-estar em 4 Patas <i class="fa-solid fa-dog"></i></h1>
+            <p>A conexão que cuida</p>
+        </header>
+
+        <main>
+            <section id="ritual-do-dia">
+                <h2>Ritual do Dia</h2>
+                <p id="dica-do-dia"></p>
+            </section>
+
+            <section id="mapa-de-humor">
+                <h2>Mapa de Humor Animal</h2>
+                <p>Como seu pet está se sentindo hoje?</p>
+                <div class="mood-options">
+                    <button class="mood-btn" data-mood="feliz">Feliz</button>
+                    <button class="mood-btn" data-mood="ansioso">Ansioso</button>
+                    <button class="mood-btn" data-mood="agitado">Agitado</button>
+                    <button class="mood-btn" data-mood="preguicoso">Preguiçoso</button>
+                </div>
+                <div id="dica-de-humor"></div>
+            </section>
+
+            <section id="perfil-pet-zen">
+                <h2>Perfil Pet Zen</h2>
+                <div id="perfis-container">
+                    </div>
+                <button id="add-pet-btn">Adicionar Novo Pet</button>
+            </section>
+        </main>
+
+        <div id="modal-pet" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <h2>Perfil do Pet</h2>
+                <form id="pet-form">
+                    <input type="text" id="pet-name" placeholder="Nome do Pet" required>
+                    <input type="text" id="pet-routine" placeholder="Rotina">
+                    <input type="text" id="pet-vaccines" placeholder="Vacinas">
+                    <input type="text" id="pet-likes" placeholder="Gostos">
+                    <input type="text" id="pet-achievements" placeholder="Conquistas">
+                    <button type="submit">Salvar</button>
+                </form>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+    </html>
